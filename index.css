@@ -1,0 +1,19 @@
+/* Placeholder index.css — included at runtime (keeps Vite quiet during build)
+   If you have a runtime-generated CSS file, replace this file with your generated output
+   or adjust the build / deployment to serve the runtime asset at /index.css */
+
+:root {
+  --app-bg: #001a21;
+  --text: #e0f2f1;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
